@@ -1,0 +1,166 @@
+{
+  "file": "F:\\codexworkspace\\longhua_school\\reports\\CAMPUS\\r4\\Campus.blend",
+  "file_size_mb": 20.63,
+  "load_seconds": 0.29,
+  "scene": "Longhua_Campus_Comparison",
+  "counts": {
+    "objects": 3049,
+    "mesh_datablocks": 129,
+    "images": 16,
+    "materials": 98,
+    "cameras": 2,
+    "lights": 1
+  },
+  "geometry": {
+    "total_tris": 1395613,
+    "avg_tris_per_object": 458.2,
+    "instancing_ratio": 0.029,
+    "linked_mesh_datablocks": 87,
+    "shared_objects": 3004,
+    "nonlibrary_mesh_objects": 3046,
+    "shared_object_ratio": 0.9862
+  },
+  "duplicate_mesh_groups": 0,
+  "duplicate_mesh_examples": [],
+  "heavy_objects": [
+    {
+      "name": "Q_M01_TRACK_A",
+      "tris": 5432,
+      "verts": 2910,
+      "data_users": 1,
+      "modifiers": [],
+      "collection": "TEST_01_M01"
+    },
+    {
+      "name": "Q_M03Q_Pool",
+      "tris": 4644,
+      "verts": 2324,
+      "data_users": 1,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_M03_Ribbon",
+      "tris": 3864,
+      "verts": 1944,
+      "data_users": 1,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_BoundaryGuide",
+      "tris": 2892,
+      "verts": 1928,
+      "data_users": 1,
+      "modifiers": [],
+      "collection": "TEST_00_Base"
+    },
+    {
+      "name": "Q_M03_Bamboo2",
+      "tris": 2816,
+      "verts": 2640,
+      "data_users": 10,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_M03_Bamboo2.001",
+      "tris": 2816,
+      "verts": 2640,
+      "data_users": 10,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_M03_Bamboo2.002",
+      "tris": 2816,
+      "verts": 2640,
+      "data_users": 10,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_M03_Bamboo2.003",
+      "tris": 2816,
+      "verts": 2640,
+      "data_users": 10,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_M03_Bamboo2.004",
+      "tris": 2816,
+      "verts": 2640,
+      "data_users": 10,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_M03_Bamboo2.005",
+      "tris": 2816,
+      "verts": 2640,
+      "data_users": 10,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_M03_Bamboo2.006",
+      "tris": 2816,
+      "verts": 2640,
+      "data_users": 10,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_M03_Bamboo2.007",
+      "tris": 2816,
+      "verts": 2640,
+      "data_users": 10,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_M03_Bamboo2.008",
+      "tris": 2816,
+      "verts": 2640,
+      "data_users": 10,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_M03_Bamboo2.009",
+      "tris": 2816,
+      "verts": 2640,
+      "data_users": 10,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    },
+    {
+      "name": "Q_M03_Bamboo4",
+      "tris": 2816,
+      "verts": 2640,
+      "data_users": 10,
+      "modifiers": [],
+      "collection": "TEST_12_Quad"
+    }
+  ],
+  "textures": {
+    "image_count": 16,
+    "total_mpx": 18.58,
+    "oversize": []
+  },
+  "heavy_modifiers": [],
+  "empties": [],
+  "missing_dependencies": [],
+  "orphan_meshes": [],
+  "warnings": [],
+  "delta": {
+    "objects": 0,
+    "tris": 0,
+    "file_size_mb": 0.0,
+    "load_seconds": 0.02,
+    "duplicate_groups": 0,
+    "instancing_ratio": 0.0,
+    "total_mpx": 0.0
+  }
+}

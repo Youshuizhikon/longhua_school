@@ -1,0 +1,37 @@
+{
+  "tris": {
+    "TEST_01_M01": 7565,
+    "TEST_10_P2": 76760,
+    "TEST_11_WG": 48494,
+    "TEST_12_Quad": 263912,
+    "TEST_00_Base": 2928,
+    "TEST_20_T1": 29080,
+    "TEST_21_Elbow": 23292,
+    "TEST_22_B2": 34724,
+    "TEST_13_P1": 54660,
+    "TEST_14_North": 56940,
+    "TEST_15_Link": 23420,
+    "TEST_16_CourtHut": 120,
+    "TEST_17_NB_Unassigned": 684,
+    "TEST_24_Garden": 53038,
+    "TEST_23_Pergola": 2448,
+    "TEST_30_Sport": 2940,
+    "TEST_40_Planting": 655490,
+    "TEST_31_Lamps": 3372,
+    "TEST_41_Understorey": 47758,
+    "TEST_25_LobbyStudy": 792,
+    "TEST_32_Fences": 10800
+  },
+  "sun": [
+    -0.15758264064788818,
+    -0.772154688835144,
+    -0.6155849099159241
+  ],
+  "elevation": 37.99443318720493,
+  "missing": [],
+  "source": "e869a91a0ee61e5fdaac8b4e35e37834aaa458783a5de396a5a8fbbf76fac258",
+  "copy": "4f6f47cc1ac4574f40bb30d6e4c2bbd80eebe6a72a8490bc14ce3d9affe2933f",
+  "samples": 64,
+  "raytracing": true,
+  "clip_start": 0.6000000238418579
+}
