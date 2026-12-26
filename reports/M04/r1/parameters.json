@@ -1,0 +1,11 @@
+{
+ "H": 3.9,
+ "bay": 8.4,
+ "width": 33.6,
+ "depth": 13.2,
+ "datum": 0.9,
+ "visible_upper_bands": 4,
+ "roof": 20.4,
+ "source": "C026,028,031.5,061; B025,165; A011",
+ "status": "local facade study; not placed"
+}

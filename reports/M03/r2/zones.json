@@ -1,0 +1,185 @@
+{
+  "study": "M03_Library_Study",
+  "main": "LonghuaHighSchool",
+  "frame": 3,
+  "visible": 345,
+  "zones": {
+    "M03_Facade": [
+      65,
+      280
+    ],
+    "M03_Canopy": [
+      5,
+      340
+    ],
+    "M03_Entries": [
+      11,
+      334
+    ],
+    "M03_Walk": [
+      54,
+      291
+    ],
+    "M03_Drain": [
+      32,
+      313
+    ],
+    "M03_Island": [
+      5,
+      340
+    ],
+    "M03_Shingle": [
+      78,
+      267
+    ],
+    "M03_Understory": [
+      33,
+      312
+    ],
+    "M03_Bamboo": [
+      62,
+      283
+    ]
+  },
+  "images": [
+    "assets/textures/site/single/CT-1.png",
+    "assets/textures/site/single/CT-2.png",
+    "assets/textures/site/single/CT-A.png",
+    "assets/textures/site/single/Clay.png",
+    "assets/textures/site/single/Edging.png",
+    "assets/textures/site/single/FIELD.png",
+    "assets/textures/site/single/Pavers.png",
+    "assets/textures/site/single/ROAD_E.png",
+    "assets/textures/site/single/ROAD_M.png",
+    "assets/textures/site/single/Rubber.png",
+    "assets/textures/site/single/Soil.png",
+    "assets/textures/site/single/Start.png",
+    "assets/textures/site/single/Stripe.png",
+    "assets/textures/site/single/Track.png",
+    "assets/textures/site/single/Turf.png"
+  ],
+  "packed": [
+    "M02_Motto"
+  ],
+  "probe_offset_clip_range": {
+    "M03_Mirror0": [
+      0.2499999850988388,
+      0.019999999552965164,
+      1.2999999523162842
+    ],
+    "M03_Mirror1": [
+      0.25,
+      0.019999999552965164,
+      1.2999999523162842
+    ],
+    "M03_Mirror2": [
+      0.25,
+      0.019999999552965164,
+      1.2999999523162842
+    ]
+  },
+  "bounds": {
+    "Ribbon": [
+      [
+        -1.4739999771118164,
+        19.474000930786133
+      ],
+      [
+        -1.4739999771118164,
+        14.399999618530273
+      ],
+      [
+        0.0,
+        5.589000225067139
+      ]
+    ],
+    "IslandWall": [
+      [
+        3.9341092109680176,
+        14.065890312194824
+      ],
+      [
+        3.489000082015991,
+        11.902103424072266
+      ],
+      [
+        0.0,
+        0.41999998688697815
+      ]
+    ],
+    "CourtLamp": [
+      [
+        8.944999694824219,
+        9.055000305175781
+      ],
+      [
+        10.844999313354492,
+        10.954999923706055
+      ],
+      [
+        0.3059999942779541,
+        0.8539999723434448
+      ]
+    ],
+    "RoundPier": [
+      [
+        0.25,
+        17.75
+      ],
+      [
+        13.369999885559082,
+        13.869999885559082
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ],
+    "Boulder0": [
+      [
+        6.386718273162842,
+        8.77210807800293
+      ],
+      [
+        6.253195762634277,
+        8.328995704650879
+      ],
+      [
+        0.18259745836257935,
+        1.507349967956543
+      ]
+    ],
+    "Boulder1": [
+      [
+        10.461037635803223,
+        12.43737506866455
+      ],
+      [
+        5.619316577911377,
+        7.4579691886901855
+      ],
+      [
+        0.22814828157424927,
+        1.1346776485443115
+      ]
+    ],
+    "Boulder2": [
+      [
+        5.561001300811768,
+        6.804991245269775
+      ],
+      [
+        5.9372453689575195,
+        7.230946063995361
+      ],
+      [
+        0.2647831439971924,
+        0.8076035380363464
+      ]
+    ]
+  },
+  "path_m": 3.6525510164630677,
+  "min_step": 0.04011815745125476,
+  "max_step": 0.07400707738803368,
+  "min_bed_clearance_m": 2.3584007024765015
+}

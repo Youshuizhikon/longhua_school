@@ -1,0 +1,114 @@
+[
+  {
+    "rev": "r0",
+    "objects": 444,
+    "tris": 107013,
+    "duplicate_groups": 0,
+    "instancing": 0.083,
+    "coverage": 0.9474,
+    "mp": 18.58,
+    "size_mb": 1.02,
+    "open_s": 0.13,
+    "batches": 2,
+    "samples": 6,
+    "max_in_batch_gap_s": 0.32548022270202637,
+    "gpu_mib": 2777,
+    "rss_mib": 206.24,
+    "free_gib": [
+      57.947,
+      14.664
+    ]
+  },
+  {
+    "rev": "r1",
+    "objects": 769,
+    "tris": 283581,
+    "duplicate_groups": 0,
+    "instancing": 0.092,
+    "coverage": 0.9596,
+    "mp": 18.58,
+    "size_mb": 1.63,
+    "open_s": 0.1,
+    "batches": 7,
+    "samples": 264,
+    "max_in_batch_gap_s": 0.3376772403717041,
+    "gpu_mib": 4932,
+    "rss_mib": 1513.35,
+    "free_gib": [
+      56.181,
+      12.014
+    ],
+    "times": {
+      "six": {
+        "frames": 6,
+        "mean_s": 0.09715,
+        "p95_s": 0.17215,
+        "bytes": 2130605
+      },
+      "common": {
+        "frames": 6,
+        "mean_s": 4.0454,
+        "p95_s": 7.611875,
+        "bytes": 16670412
+      },
+      "detail_": {
+        "frames": 6,
+        "mean_s": 4.0454,
+        "p95_s": 7.611875,
+        "bytes": 16670412
+      }
+    }
+  },
+  {
+    "rev": "r2",
+    "objects": 795,
+    "tris": 355681,
+    "duplicate_groups": 0,
+    "instancing": 0.089,
+    "coverage": 0.961,
+    "mp": 18.58,
+    "size_mb": 1.63,
+    "open_s": 0.12,
+    "batches": 5,
+    "samples": 920,
+    "max_in_batch_gap_s": 0.473130464553833,
+    "gpu_mib": 5344,
+    "rss_mib": 1425.93,
+    "free_gib": [
+      56.229,
+      11.737
+    ],
+    "times": {
+      "six": {
+        "frames": 6,
+        "mean_s": 0.09421666666666666,
+        "p95_s": 0.15705,
+        "bytes": 2181025
+      },
+      "common": {
+        "frames": 6,
+        "mean_s": 3.3099499999999993,
+        "p95_s": 4.424125,
+        "bytes": 18227239
+      },
+      "detail_": {
+        "frames": 15,
+        "mean_s": 3.4604466666666673,
+        "p95_s": 4.564869999999999,
+        "bytes": 42647688
+      },
+      "motion/": {
+        "frames": 64,
+        "mean_s": 0.1016984375,
+        "p95_s": 0.109785,
+        "bytes": 43799417
+      },
+      "reel/": {
+        "frames": 64,
+        "mean_s": 3.1944578125000005,
+        "p95_s": 3.343005,
+        "bytes": 175298191
+      }
+    }
+  }
+]
