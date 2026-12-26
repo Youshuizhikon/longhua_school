@@ -1,0 +1,260 @@
+{
+  "file": "F:\\codexworkspace\\longhua_school\\longhua_school.blend",
+  "file_size_mb": 1.02,
+  "load_seconds": 0.17,
+  "scene": "LonghuaHighSchool",
+  "counts": {
+    "objects": 444,
+    "mesh_datablocks": 51,
+    "images": 17,
+    "materials": 62,
+    "cameras": 6,
+    "lights": 5
+  },
+  "geometry": {
+    "total_tris": 107013,
+    "avg_tris_per_object": 247.1,
+    "instancing_ratio": 0.083,
+    "linked_mesh_datablocks": 36,
+    "shared_objects": 378,
+    "nonlibrary_mesh_objects": 399,
+    "shared_object_ratio": 0.9474
+  },
+  "duplicate_mesh_groups": 0,
+  "duplicate_mesh_examples": [],
+  "heavy_objects": [
+    {
+      "name": "M01_TRACK_A",
+      "tris": 5432,
+      "verts": 2910,
+      "data_users": 1,
+      "modifiers": [],
+      "collection": "SITE_Track_A"
+    },
+    {
+      "name": "M02_Garden",
+      "tris": 2244,
+      "verts": 1420,
+      "data_users": 2,
+      "modifiers": [],
+      "collection": "M02_Roof"
+    },
+    {
+      "name": "M02_SRC_Garden",
+      "tris": 2244,
+      "verts": 1420,
+      "data_users": 2,
+      "modifiers": [],
+      "collection": "M02_P2_Modules"
+    },
+    {
+      "name": "M02_Motto",
+      "tris": 1920,
+      "verts": 1067,
+      "data_users": 2,
+      "modifiers": [],
+      "collection": "M02_Bridge"
+    },
+    {
+      "name": "M02_SRC_Motto",
+      "tris": 1920,
+      "verts": 1067,
+      "data_users": 2,
+      "modifiers": [],
+      "collection": "M02_P2_Modules"
+    },
+    {
+      "name": "M02_SRC_StairTower",
+      "tris": 1920,
+      "verts": 1184,
+      "data_users": 2,
+      "modifiers": [],
+      "collection": "M02_P2_Modules"
+    },
+    {
+      "name": "M02_StairTower",
+      "tris": 1920,
+      "verts": 1184,
+      "data_users": 2,
+      "modifiers": [],
+      "collection": "M02_Stair"
+    },
+    {
+      "name": "M02_Flowers3",
+      "tris": 1854,
+      "verts": 3396,
+      "data_users": 5,
+      "modifiers": [],
+      "collection": "M02_Planters"
+    },
+    {
+      "name": "M02_Flowers3.001",
+      "tris": 1854,
+      "verts": 3396,
+      "data_users": 5,
+      "modifiers": [],
+      "collection": "M02_Planters"
+    },
+    {
+      "name": "M02_Flowers3.002",
+      "tris": 1854,
+      "verts": 3396,
+      "data_users": 5,
+      "modifiers": [],
+      "collection": "M02_Planters"
+    },
+    {
+      "name": "M02_Flowers3.003",
+      "tris": 1854,
+      "verts": 3396,
+      "data_users": 5,
+      "modifiers": [],
+      "collection": "M02_Planters"
+    },
+    {
+      "name": "M02_SRC_Flowers3",
+      "tris": 1854,
+      "verts": 3396,
+      "data_users": 5,
+      "modifiers": [],
+      "collection": "M02_P2_Modules"
+    },
+    {
+      "name": "M02_Flowers1",
+      "tris": 1828,
+      "verts": 3354,
+      "data_users": 5,
+      "modifiers": [],
+      "collection": "M02_Planters"
+    },
+    {
+      "name": "M02_Flowers1.001",
+      "tris": 1828,
+      "verts": 3354,
+      "data_users": 5,
+      "modifiers": [],
+      "collection": "M02_Planters"
+    },
+    {
+      "name": "M02_Flowers1.002",
+      "tris": 1828,
+      "verts": 3354,
+      "data_users": 5,
+      "modifiers": [],
+      "collection": "M02_Planters"
+    }
+  ],
+  "textures": {
+    "image_count": 17,
+    "total_mpx": 18.58,
+    "oversize": []
+  },
+  "heavy_modifiers": [],
+  "empties": [],
+  "missing_dependencies": [],
+  "orphan_meshes": [],
+  "teaching": {
+    "revision": "r4",
+    "study": "M02_P2_Study",
+    "site_visible_instances": 0,
+    "assembly_mesh_objects": 356,
+    "evaluated_triangles": 76760,
+    "groups": {
+      "M02_Court": 8244,
+      "M02_South": 8532,
+      "M02_Ends": 4644,
+      "M02_Pilotis": 3180,
+      "M02_Bridge": 8556,
+      "M02_Stair": 3336,
+      "M02_Roof": 5092,
+      "M02_Weather": 4980,
+      "M02_Planters": 30196
+    },
+    "by_module": {
+      "Bay_2.520_0": 792,
+      "Bay_8.400_2": 3540,
+      "Bay_8.400_0": 3300,
+      "Bay_4.116_0": 1080,
+      "Bay_10.164_2": 708,
+      "Bay_8.400_1": 3780,
+      "Bay_10.164_1": 756,
+      "Bay_10.164_0": 660,
+      "Bay_4.200_0": 2160,
+      "Cuboid": 1788,
+      "Return_0": 2124,
+      "Return_1": 2412,
+      "Column": 2760,
+      "Balustrade": 4368,
+      "LinkRail": 720,
+      "Motto": 1920,
+      "EndRail": 504,
+      "StairTower": 1920,
+      "Access": 1200,
+      "Garden": 2244,
+      "Sedum0": 960,
+      "Sedum1": 960,
+      "Sedum2": 928,
+      "Runoff_3": 104,
+      "Runoff_0": 156,
+      "Runoff_2": 104,
+      "Runoff_1": 104,
+      "Outlet": 4512,
+      "Flowers0": 8620,
+      "Flowers1": 7312,
+      "Flowers2": 6584,
+      "Flowers3": 7416,
+      "Scatter0": 132,
+      "Scatter1": 132
+    },
+    "instances": {
+      "Bay_2.520_0": 3,
+      "Bay_8.400_2": 5,
+      "Bay_8.400_0": 5,
+      "Bay_4.116_0": 3,
+      "Bay_10.164_2": 1,
+      "Bay_8.400_1": 5,
+      "Bay_10.164_1": 1,
+      "Bay_10.164_0": 1,
+      "Bay_4.200_0": 6,
+      "Cuboid": 149,
+      "Return_0": 3,
+      "Return_1": 3,
+      "Column": 10,
+      "Balustrade": 14,
+      "LinkRail": 2,
+      "Motto": 1,
+      "EndRail": 3,
+      "StairTower": 1,
+      "Access": 5,
+      "Garden": 1,
+      "Sedum0": 30,
+      "Sedum1": 30,
+      "Sedum2": 29,
+      "Runoff_3": 4,
+      "Runoff_0": 6,
+      "Runoff_2": 4,
+      "Runoff_1": 4,
+      "Outlet": 4,
+      "Flowers0": 5,
+      "Flowers1": 4,
+      "Flowers2": 4,
+      "Flowers3": 4,
+      "Scatter0": 3,
+      "Scatter1": 3
+    },
+    "modules": 34,
+    "shared_objects": 350,
+    "materials": 37,
+    "max_plant_tris": 1854
+  },
+  "warnings": [],
+  "delta": {
+    "objects": 0,
+    "tris": 204,
+    "file_size_mb": 0.01,
+    "load_seconds": 0.08,
+    "duplicate_groups": 0,
+    "instancing_ratio": 0.0,
+    "total_mpx": 0.0
+  }
+}

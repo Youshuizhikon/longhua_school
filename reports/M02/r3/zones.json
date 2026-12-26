@@ -1,0 +1,76 @@
+{
+  "zones": {
+    "M02_Court": [
+      15,
+      342
+    ],
+    "M02_South": [
+      15,
+      342
+    ],
+    "M02_Ends": [
+      15,
+      342
+    ],
+    "M02_Pilotis": [
+      45,
+      312
+    ],
+    "M02_Bridge": [
+      107,
+      250
+    ],
+    "M02_Stair": [
+      24,
+      333
+    ],
+    "M02_Roof": [
+      90,
+      267
+    ],
+    "M02_Weather": [
+      22,
+      335
+    ],
+    "M02_Planters": [
+      23,
+      334
+    ]
+  },
+  "visible_mesh_count": 357,
+  "images": [
+    "assets/textures/site/single/CT-1.png",
+    "assets/textures/site/single/CT-2.png",
+    "assets/textures/site/single/CT-A.png",
+    "assets/textures/site/single/Clay.png",
+    "assets/textures/site/single/Edging.png",
+    "assets/textures/site/single/FIELD.png",
+    "assets/textures/site/single/Pavers.png",
+    "assets/textures/site/single/ROAD_E.png",
+    "assets/textures/site/single/ROAD_M.png",
+    "assets/textures/site/single/Rubber.png",
+    "assets/textures/site/single/Soil.png",
+    "assets/textures/site/single/Start.png",
+    "assets/textures/site/single/Stripe.png",
+    "assets/textures/site/single/Track.png",
+    "assets/textures/site/single/Turf.png"
+  ],
+  "scene": "M02_P2_Study",
+  "site": "LonghuaHighSchool",
+  "frame": 3,
+  "daylight": {
+    "vector": [
+      0.15758264064788818,
+      0.772154688835144,
+      0.6155849099159241
+    ],
+    "altitude": 37.99443318720493,
+    "energy": 5.300000190734863,
+    "angle": 0.052000001072883606
+  },
+  "engine": "BLENDER_EEVEE",
+  "raytracing": true,
+  "samples": 64,
+  "clip": 0.550000011920929,
+  "view": "AgX"
+}
