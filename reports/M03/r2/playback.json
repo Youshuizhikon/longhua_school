@@ -1,0 +1,24 @@
+{
+  "keys_per_curve": 64,
+  "curves": 7,
+  "cuts": [],
+  "renders": [
+    {
+      "frame": 1,
+      "camera": "S4_ReviewTrack",
+      "lens_mm": 28.0
+    },
+    {
+      "frame": 32,
+      "camera": "S4_ReviewTrack",
+      "lens_mm": 28.0
+    },
+    {
+      "frame": 64,
+      "camera": "S4_ReviewTrack",
+      "lens_mm": 28.0
+    }
+  ],
+  "restored_objects": 795,
+  "dirty": false
+}
