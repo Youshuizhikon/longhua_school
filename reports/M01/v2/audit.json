@@ -1,0 +1,163 @@
+{
+  "file": "F:\\codexworkspace\\longhua_school\\longhua_school.blend",
+  "file_size_mb": 0.26,
+  "load_seconds": 0.07,
+  "scene": "LonghuaHighSchool",
+  "counts": {
+    "objects": 53,
+    "mesh_datablocks": 18,
+    "images": 13,
+    "materials": 25,
+    "cameras": 5,
+    "lights": 3
+  },
+  "geometry": {
+    "total_tris": 13273,
+    "avg_tris_per_object": 295.0,
+    "instancing_ratio": 0.089,
+    "linked_mesh_datablocks": 4
+  },
+  "duplicate_mesh_groups": 0,
+  "duplicate_mesh_examples": [],
+  "heavy_objects": [
+    {
+      "name": "M01_FB",
+      "tris": 5432,
+      "verts": 2910,
+      "data_users": 2,
+      "modifiers": [],
+      "collection": "00_SITE_ESTIMATED"
+    },
+    {
+      "name": "M01_TRACK_A",
+      "tris": 5432,
+      "verts": 2910,
+      "data_users": 2,
+      "modifiers": [],
+      "collection": "SITE_Track_A"
+    },
+    {
+      "name": "M01_FB_infield",
+      "tris": 580,
+      "verts": 388,
+      "data_users": 2,
+      "modifiers": [],
+      "collection": "00_SITE_ESTIMATED"
+    },
+    {
+      "name": "M01_Infield",
+      "tris": 580,
+      "verts": 388,
+      "data_users": 2,
+      "modifiers": [],
+      "collection": "SITE_Track_A"
+    },
+    {
+      "name": "M01_LeafLitter",
+      "tris": 440,
+      "verts": 550,
+      "data_users": 1,
+      "modifiers": [],
+      "collection": "SITE_TreePits"
+    },
+    {
+      "name": "M01_PLAZA_N",
+      "tris": 253,
+      "verts": 170,
+      "data_users": 1,
+      "modifiers": [],
+      "collection": "SITE_Plaza"
+    },
+    {
+      "name": "M01_Pool00",
+      "tris": 18,
+      "verts": 12,
+      "data_users": 24,
+      "modifiers": [],
+      "collection": "SITE_TreePits"
+    },
+    {
+      "name": "M01_Pool01",
+      "tris": 18,
+      "verts": 12,
+      "data_users": 24,
+      "modifiers": [],
+      "collection": "SITE_TreePits"
+    },
+    {
+      "name": "M01_Pool02",
+      "tris": 18,
+      "verts": 12,
+      "data_users": 24,
+      "modifiers": [],
+      "collection": "SITE_TreePits"
+    },
+    {
+      "name": "M01_Pool03",
+      "tris": 18,
+      "verts": 12,
+      "data_users": 24,
+      "modifiers": [],
+      "collection": "SITE_TreePits"
+    },
+    {
+      "name": "M01_Pool04",
+      "tris": 18,
+      "verts": 12,
+      "data_users": 24,
+      "modifiers": [],
+      "collection": "SITE_TreePits"
+    },
+    {
+      "name": "M01_Pool05",
+      "tris": 18,
+      "verts": 12,
+      "data_users": 24,
+      "modifiers": [],
+      "collection": "SITE_TreePits"
+    },
+    {
+      "name": "M01_Pool06",
+      "tris": 18,
+      "verts": 12,
+      "data_users": 24,
+      "modifiers": [],
+      "collection": "SITE_TreePits"
+    },
+    {
+      "name": "M01_Pool07",
+      "tris": 18,
+      "verts": 12,
+      "data_users": 24,
+      "modifiers": [],
+      "collection": "SITE_TreePits"
+    },
+    {
+      "name": "M01_Pool08",
+      "tris": 18,
+      "verts": 12,
+      "data_users": 24,
+      "modifiers": [],
+      "collection": "SITE_TreePits"
+    }
+  ],
+  "textures": {
+    "image_count": 13,
+    "total_mpx": 14.56,
+    "oversize": []
+  },
+  "heavy_modifiers": [],
+  "empties": [],
+  "missing_dependencies": [],
+  "orphan_meshes": [],
+  "warnings": [],
+  "delta": {
+    "objects": 1,
+    "tris": 440,
+    "file_size_mb": 0.01,
+    "load_seconds": -0.04,
+    "duplicate_groups": 0,
+    "instancing_ratio": -0.0,
+    "total_mpx": 0.0
+  }
+}

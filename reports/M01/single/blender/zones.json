@@ -1,0 +1,113 @@
+{
+  "00_SITE_ESTIMATED": {
+    "hidden": [
+      "M01_BLUE_CT",
+      "M01_NW_STRIP"
+    ],
+    "remaining": 39
+  },
+  "SITE_Paving": {
+    "hidden": [
+      "M01_Campus_inferred"
+    ],
+    "remaining": 40
+  },
+  "SITE_Track_A": {
+    "hidden": [
+      "M01_Infield",
+      "M01_TRACK_A"
+    ],
+    "remaining": 39
+  },
+  "SITE_Basketball": {
+    "hidden": [
+      "M01_CT-1",
+      "M01_CT-1_Buffer",
+      "M01_CT-2",
+      "M01_CT-2_Buffer",
+      "M01_CT-A",
+      "M01_CT-A_Buffer"
+    ],
+    "remaining": 35
+  },
+  "SITE_Plaza": {
+    "hidden": [
+      "M01_LeafLitter",
+      "M01_PLAZA_N",
+      "M01_Pool00",
+      "M01_Pool01",
+      "M01_Pool02",
+      "M01_Pool03",
+      "M01_Pool04",
+      "M01_Pool05",
+      "M01_Pool06",
+      "M01_Pool07",
+      "M01_Pool08",
+      "M01_Pool09",
+      "M01_Pool10",
+      "M01_Pool11",
+      "M01_Pool12",
+      "M01_Pool13",
+      "M01_Pool14",
+      "M01_Pool15",
+      "M01_Pool16",
+      "M01_Pool17",
+      "M01_Pool18",
+      "M01_Pool19",
+      "M01_Pool20",
+      "M01_Pool21",
+      "M01_Pool22",
+      "M01_Pool23"
+    ],
+    "remaining": 15
+  },
+  "SITE_TreePits": {
+    "hidden": [
+      "M01_LeafLitter",
+      "M01_Pool00",
+      "M01_Pool01",
+      "M01_Pool02",
+      "M01_Pool03",
+      "M01_Pool04",
+      "M01_Pool05",
+      "M01_Pool06",
+      "M01_Pool07",
+      "M01_Pool08",
+      "M01_Pool09",
+      "M01_Pool10",
+      "M01_Pool11",
+      "M01_Pool12",
+      "M01_Pool13",
+      "M01_Pool14",
+      "M01_Pool15",
+      "M01_Pool16",
+      "M01_Pool17",
+      "M01_Pool18",
+      "M01_Pool19",
+      "M01_Pool20",
+      "M01_Pool21",
+      "M01_Pool22",
+      "M01_Pool23"
+    ],
+    "remaining": 16
+  },
+  "SITE_Roads": {
+    "hidden": [
+      "M01_ROAD_E",
+      "M01_ROAD_M"
+    ],
+    "remaining": 39
+  },
+  "SITE_Base": {
+    "hidden": [
+      "M01_Base"
+    ],
+    "remaining": 40
+  },
+  "SITE_Football": {
+    "hidden": [
+      "M01_FIELD"
+    ],
+    "remaining": 40
+  }
+}

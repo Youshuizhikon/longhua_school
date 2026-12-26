@@ -1,0 +1,39 @@
+"""Small flowerbox cultivars, runners and roof planting islands."""
+from m02_mesh import Mesh,cos,sin,pi
+import random
+def sprig(m,p,r,width,droop,flowers):
+    x,y,z=p;a=r.uniform(-2.5,5)
+    dx=cos(a)*width;dy=sin(a)*width
+    last=p
+    for i in range(1,6):
+        t=i/5
+        X=x+t*dx;Y=y+t*dy;Z=z+.14*t+.14*sin(t*2.05)-droop*t*t
+        m.beam(last,(X,Y,Z),.009,.009,'Wood');last=X,Y,Z
+        for j in (-1,1):
+            u=a+j*r.uniform(.4,2.2);l=r.uniform(.09,.166)
+            U=cos(u)*l;V=sin(u)*l;v=r.uniform(-.045,.065)
+            c=r.choice(['LeafA','LeafB','LeafC','LeafA'])
+            A=(X,Y,Z);B=(X+U*.45-V*.35,Y+V*.45+U*.35,Z+.015)
+            C=(X+U,Y+V,Z+v);D=(X+U*.45+V*.35,Y+V*.45-U*.35,Z+.015)
+            m.face([A,D,C],c);m.face([A,C,B],c)
+        if flowers and i>2:
+            for k in range(3):
+                u=2*pi*k/3+a;xx=cos(u)*.065;yy=sin(u)*.065
+                m.face([(X,Y,Z),(X+xx*.6+yy*.52,Y+yy*.6-xx*.52,Z+.035),(X+xx,Y+yy,Z+.063),(X+xx*.55-yy*.44,Y+yy*.55+xx*.44,Z+.028)],r.choice(['PetalA','PetalB','PetalC']))
+def box(seed):
+    m=Mesh();r=random.Random(seed)
+    m.box(-.81,-.245,0,1.62,.49,.07,'Pier')
+    m.box(-.85,-.275,.07,1.7,.55,.4,'Stone')
+    m.box(-.8,-.225,.47,1.60,.45,.009,'Bed')
+    for _ in range(20):
+        x=r.uniform(-.76,.76);y=r.uniform(-.19,.19)
+        sprig(m,(x,y,.478),r,r.uniform(.14,.48),r.uniform(-.24,.34),r.random()<.6)
+    return m
+def tuft(seed):
+    r=random.Random(seed);m=Mesh()
+    for i in range(32):
+        a=r.uniform(0,2*pi);l=r.uniform(.16,.48)
+        x,y=r.uniform(-.3,.3),r.uniform(-.24,.24)
+        u,v=cos(a)*l,sin(a)*l
+        m.face([(x-.2*v,y+.2*u,0),(x+.2*v,y-.2*u,0),(x+u,y+v,l*.65)],r.choice(['LeafA','LeafC','LeafB']))
+    return m
