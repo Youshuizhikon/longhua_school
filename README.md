@@ -16,4 +16,19 @@
 
 r4 是空间关系试验。校内导览将运动场列在 L2，图书馆和室内篮球馆列在 L1。模型尚未还原下层空间和出入口高差。宿舍高度、建筑位置、功能归属以及局部连接方式仍待核实。本模型仅供视觉研究。
 
-公开版省略第三方参考视频与照片、本地日志、临时文件和历史备份。
+## 项目资源
+
+[下载 r4 全套资源](https://github.com/Youshuizhikon/longhua_school/releases/tag/resources-r4) · [逐文件索引](https://github.com/Youshuizhikon/longhua_school/releases/download/resources-r4/FILES.txt) · [压缩包校验值](https://github.com/Youshuizhikon/longhua_school/releases/download/resources-r4/SHA256SUMS.txt)
+
+主分支包含可编辑工程、各阶段根目录存档、脚本、贴图、参考照片、总图和制作文档。较大的资源通过 Releases 分组提供。每个 ZIP 独立解压，所有分包解压到同一空目录即可合并。core 是发布前的主工程快照，配套文档更新以 main 为准。
+
+|包名前缀|内容|
+|---|---|
+|core|主工程、阶段存档、脚本、贴图、总图和参考图|
+|videos|参考视频原文件，共 3 包|
+|M01 至 M04|各阶段模型、实渲、审计和测试结果|
+|CAMPUS|整校试摆各版本、逐帧渲染和动画|
+|VIDEO_REVIEW|参考视频选帧、标注与复测|
+|measurements|测量脚本、投影数据及中间图像|
+
+第三方素材归原权利人所有，来源见 [参考资料台账](assets/refs/INDEX.csv)。资源包省略运行日志、环境诊断、网页请求缓存、自动备份及重复归档。历史文档中的本机路径和启动说明可能已过期。
