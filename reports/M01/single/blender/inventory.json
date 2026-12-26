@@ -1,0 +1,147 @@
+{
+  "scene": "LonghuaHighSchool",
+  "dirty": false,
+  "images": [
+    "assets/textures/site/single/Clay.png",
+    "assets/textures/site/single/CT-1.png",
+    "assets/textures/site/single/CT-2.png",
+    "assets/textures/site/single/CT-A.png",
+    "assets/textures/site/single/Edging.png",
+    "assets/textures/site/single/FIELD.png",
+    "assets/textures/site/single/Pavers.png",
+    "assets/textures/site/single/ROAD_E.png",
+    "assets/textures/site/single/ROAD_M.png",
+    "assets/textures/site/single/Rubber.png",
+    "assets/textures/site/single/Soil.png",
+    "assets/textures/site/single/Start.png",
+    "assets/textures/site/single/Stripe.png",
+    "assets/textures/site/single/Track.png",
+    "assets/textures/site/single/Turf.png"
+  ],
+  "collections": {
+    "00_SITE": [
+      "SITE_Ground_Placeholder"
+    ],
+    "00_SITE_ESTIMATED": [
+      "M01_BLUE_CT",
+      "M01_NW_STRIP"
+    ],
+    "10_BUILDING_PROTO": [],
+    "11_BUILDING_INSTANCE": [],
+    "20_LANDSCAPE": [],
+    "30_CAMERAS": [
+      "CAM_Overview_总览",
+      "CAM_Axis_主轴",
+      "CAM_Gate_校门",
+      "CAM_Lib_图书馆"
+    ],
+    "40_LIGHTS": [
+      "SUN_Day",
+      "SUN_Dusk",
+      "SUN_Night"
+    ],
+    "50_PROPS": [],
+    "60_CAMERAS_ANIM": [],
+    "90_RENDER": [],
+    "M01_Review": [
+      "M01_Camera"
+    ],
+    "SITE_Base": [
+      "M01_Base"
+    ],
+    "SITE_Basketball": [
+      "M01_CT-1_Buffer",
+      "M01_CT-1",
+      "M01_CT-2_Buffer",
+      "M01_CT-2",
+      "M01_CT-A_Buffer",
+      "M01_CT-A"
+    ],
+    "SITE_Football": [
+      "M01_FIELD"
+    ],
+    "SITE_Paving": [
+      "M01_Campus_inferred"
+    ],
+    "SITE_Plaza": [
+      "M01_PLAZA_N"
+    ],
+    "SITE_Roads": [
+      "M01_ROAD_M",
+      "M01_ROAD_E"
+    ],
+    "SITE_Track_A": [
+      "M01_TRACK_A",
+      "M01_Infield"
+    ],
+    "SITE_TreePits": [
+      "M01_Pool00",
+      "M01_Pool01",
+      "M01_Pool02",
+      "M01_Pool03",
+      "M01_Pool04",
+      "M01_Pool05",
+      "M01_Pool06",
+      "M01_Pool07",
+      "M01_Pool08",
+      "M01_Pool09",
+      "M01_Pool10",
+      "M01_Pool11",
+      "M01_Pool12",
+      "M01_Pool13",
+      "M01_Pool14",
+      "M01_Pool15",
+      "M01_Pool16",
+      "M01_Pool17",
+      "M01_Pool18",
+      "M01_Pool19",
+      "M01_Pool20",
+      "M01_Pool21",
+      "M01_Pool22",
+      "M01_Pool23",
+      "M01_LeafLitter"
+    ]
+  },
+  "materials": [
+    "M01_Blue_pending",
+    "M01_Clay",
+    "M01_Context",
+    "M01_CT-1",
+    "M01_CT-2",
+    "M01_CT-A",
+    "M01_Edging",
+    "M01_FIELD",
+    "M01_Ochre",
+    "M01_Olive",
+    "M01_Pavers",
+    "M01_ROAD_E",
+    "M01_ROAD_M",
+    "M01_Soil",
+    "M01_Stripe",
+    "M01_Track",
+    "M01_Turf",
+    "MAT_Asphalt_沥青",
+    "MAT_Concrete_浅灰混凝土",
+    "MAT_Glazing_玻璃",
+    "MAT_Grass_草地",
+    "MAT_Metal_金属栏杆",
+    "MAT_Paving_广场砖",
+    "MAT_Red_红砖与标识",
+    "MAT_WhiteWall_白色涂料"
+  ],
+  "objects": 50,
+  "shared": {
+    "M01_CT-1": 3,
+    "M01_Pool00": 24
+  },
+  "lights": [
+    "SUN_Day"
+  ],
+  "blender": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "samples": 64,
+  "rt": true,
+  "view": "AgX",
+  "lens": 17.0,
+  "clip": 0.75
+}

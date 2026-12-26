@@ -1,0 +1,49 @@
+{
+  "file": "F:\\codexworkspace\\longhua_school\\longhua_school.blend",
+  "file_size_mb": 0.1,
+  "load_seconds": 0.1,
+  "scene": "LonghuaHighSchool",
+  "counts": {
+    "objects": 8,
+    "mesh_datablocks": 1,
+    "images": 1,
+    "materials": 8,
+    "cameras": 4,
+    "lights": 3
+  },
+  "geometry": {
+    "total_tris": 2,
+    "avg_tris_per_object": 2.0,
+    "instancing_ratio": 0.0,
+    "linked_mesh_datablocks": 0
+  },
+  "duplicate_mesh_groups": 0,
+  "duplicate_mesh_examples": [],
+  "heavy_objects": [
+    {
+      "name": "SITE_Ground_Placeholder",
+      "tris": 2,
+      "verts": 4,
+      "data_users": 1,
+      "modifiers": [],
+      "collection": "00_SITE"
+    }
+  ],
+  "textures": {
+    "image_count": 1,
+    "total_mpx": 0.0,
+    "oversize": []
+  },
+  "heavy_modifiers": [],
+  "empties": [],
+  "missing_dependencies": [],
+  "orphan_meshes": [],
+  "warnings": [],
+  "delta": {
+    "objects": 0,
+    "tris": 0,
+    "file_size_mb": 0.01,
+    "load_seconds": 0.09,
+    "duplicate_groups": 0
+  }
+}
