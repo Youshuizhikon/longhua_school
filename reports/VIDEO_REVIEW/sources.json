@@ -1,0 +1,122 @@
+[
+  {
+    "id": "A",
+    "path": "videos/【龙高校运会】航拍视角——深圳市龙华高级中学教育集团高中部2021年校运会开幕式（完整又不太完整版）_哔哩哔哩_bilibili.mp4",
+    "sha": "4caa9ed79d4129e7f562cb1ab9d0b1dc94f0e4850af1bb76165e84bb7434d838",
+    "info": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "10453000/348433",
+          "duration": "696.866000",
+          "bit_rate": "2627693",
+          "nb_frames": "20906"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0",
+          "duration": "696.946281",
+          "bit_rate": "128000",
+          "nb_frames": "30015"
+        }
+      ],
+      "format": {
+        "duration": "696.946281",
+        "bit_rate": "2765093",
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf62.4.100",
+          "description": "Packed by Bilibili XCoder v2.0.2"
+        }
+      }
+    }
+  },
+  {
+    "id": "B",
+    "path": "videos/龙华高级中学，深圳龙华区学霸，上升空间很大_哔哩哔哩_bilibili.mp4",
+    "sha": "f7facd6425f0e9628c97bd20108a7faeb57f37934e87e033cbefe8135a818394",
+    "info": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "av1",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "4327000/144233",
+          "duration": "288.466000",
+          "bit_rate": "1864378",
+          "nb_frames": "8654"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0",
+          "duration": "288.576939",
+          "bit_rate": "128000",
+          "nb_frames": "12428"
+        }
+      ],
+      "format": {
+        "duration": "288.576939",
+        "bit_rate": "1999756",
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomav01iso2mp41",
+          "encoder": "Lavf62.4.100",
+          "description": "Bilibili VXCode Swarm Transcoder v0.7.59"
+        }
+      }
+    }
+  },
+  {
+    "id": "C",
+    "path": "videos/深圳市龙华高级中学_哔哩哔哩_bilibili.mp4",
+    "sha": "48a36cce7cd99f66d5b1b5d72756103f64e7ec735357c7cf947d9c3d3a508dc7",
+    "info": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "5554000/185133",
+          "duration": "185.133000",
+          "bit_rate": "1709383",
+          "nb_frames": "5554"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0",
+          "duration": "185.225488",
+          "bit_rate": "177492",
+          "nb_frames": "7977"
+        }
+      ],
+      "format": {
+        "duration": "185.225488",
+        "bit_rate": "1896051",
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2mp41",
+          "encoder": "Lavf62.4.100",
+          "description": "Packed by Bilibili XCoder v2.0.2"
+        }
+      }
+    }
+  }
+]
