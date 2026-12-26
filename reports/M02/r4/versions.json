@@ -1,0 +1,223 @@
+{
+  "audited": "ffeab2b5738184e05c55017f19e65883bf1268e37c54e67c2ef641f77b525ef5",
+  "later_save": "5a15b616c1ebf4a7ed3019b0554202521f7365d2e3e508289c18511f4b983d87",
+  "audited_backup": "ffeab2b5738184e05c55017f19e65883bf1268e37c54e67c2ef641f77b525ef5",
+  "later_snapshot": "5a15b616c1ebf4a7ed3019b0554202521f7365d2e3e508289c18511f4b983d87",
+  "format": "BLENDER17-01v0503",
+  "method": "Exact block and nested DATA bytes after decompression, by file order. Serialized changes do not imply artistic changes.",
+  "total": {
+    "REND": 1,
+    "TEST": 1,
+    "GLOB": 1,
+    "WM": 1,
+    "WS": 11,
+    "SN": 11,
+    "SC": 2,
+    "GR": 31,
+    "OB": 444,
+    "CA": 6,
+    "LA": 5,
+    "ME": 51,
+    "WO": 2,
+    "MA": 62,
+    "IM": 17,
+    "DNA1": 1,
+    "ENDB": 1
+  },
+  "identical": {
+    "REND": 1,
+    "TEST": 1,
+    "GLOB": 1,
+    "WS": 10,
+    "SN": 2,
+    "SC": 1,
+    "GR": 28,
+    "OB": 443,
+    "CA": 6,
+    "LA": 4,
+    "ME": 51,
+    "WO": 1,
+    "MA": 25,
+    "IM": 17,
+    "DNA1": 1,
+    "ENDB": 1
+  },
+  "changed": [
+    [
+      "SC",
+      "SCM02_P2_Study"
+    ],
+    [
+      "GR",
+      "GR10_BUILDING_PROTO"
+    ],
+    [
+      "GR",
+      "GR11_BUILDING_INSTANCE"
+    ],
+    [
+      "GR",
+      "GRM02_P2_Assembly"
+    ],
+    [
+      "OB",
+      "OBM02_ReviewCam"
+    ],
+    [
+      "LA",
+      "LAM02_Afternoon"
+    ],
+    [
+      "WO",
+      "WOM02_Daylight"
+    ],
+    [
+      "MA",
+      "MAM02_Apricot"
+    ],
+    [
+      "MA",
+      "MAM02_BaseCoral"
+    ],
+    [
+      "MA",
+      "MAM02_Bed"
+    ],
+    [
+      "MA",
+      "MAM02_Chalk"
+    ],
+    [
+      "MA",
+      "MAM02_Clay"
+    ],
+    [
+      "MA",
+      "MAM02_Cloth"
+    ],
+    [
+      "MA",
+      "MAM02_Coral"
+    ],
+    [
+      "MA",
+      "MAM02_Curtain"
+    ],
+    [
+      "MA",
+      "MAM02_Dark"
+    ],
+    [
+      "MA",
+      "MAM02_Dry"
+    ],
+    [
+      "MA",
+      "MAM02_Frame"
+    ],
+    [
+      "MA",
+      "MAM02_Frost"
+    ],
+    [
+      "MA",
+      "MAM02_Glass"
+    ],
+    [
+      "MA",
+      "MAM02_LeafA"
+    ],
+    [
+      "MA",
+      "MAM02_LeafB"
+    ],
+    [
+      "MA",
+      "MAM02_LeafC"
+    ],
+    [
+      "MA",
+      "MAM02_Lime"
+    ],
+    [
+      "MA",
+      "MAM02_Moss"
+    ],
+    [
+      "MA",
+      "MAM02_Olive"
+    ],
+    [
+      "MA",
+      "MAM02_Path"
+    ],
+    [
+      "MA",
+      "MAM02_Pavement"
+    ],
+    [
+      "MA",
+      "MAM02_PetalA"
+    ],
+    [
+      "MA",
+      "MAM02_PetalB"
+    ],
+    [
+      "MA",
+      "MAM02_PetalC"
+    ],
+    [
+      "MA",
+      "MAM02_Pier"
+    ],
+    [
+      "MA",
+      "MAM02_Rain"
+    ],
+    [
+      "MA",
+      "MAM02_RoundPier"
+    ],
+    [
+      "MA",
+      "MAM02_Seal"
+    ],
+    [
+      "MA",
+      "MAM02_Shade"
+    ],
+    [
+      "MA",
+      "MAM02_Sill"
+    ],
+    [
+      "MA",
+      "MAM02_Soffit"
+    ],
+    [
+      "MA",
+      "MAM02_Steel"
+    ],
+    [
+      "MA",
+      "MAM02_Stone"
+    ],
+    [
+      "MA",
+      "MAM02_Transom"
+    ],
+    [
+      "MA",
+      "MAM02_Tube"
+    ],
+    [
+      "MA",
+      "MAM02_Wood"
+    ],
+    [
+      "MA",
+      "MAM02_Yellow"
+    ]
+  ]
+}

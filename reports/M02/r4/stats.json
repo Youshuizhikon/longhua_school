@@ -1,0 +1,138 @@
+[
+  {
+    "revision": 1,
+    "objects": 383,
+    "total_tris": 91243,
+    "assembly": 63664,
+    "duplicates": 0,
+    "instancing_ratio": 0.088,
+    "Mpx": 18.22,
+    "MiB": 0.62,
+    "load": 0.11,
+    "samples": 48,
+    "jobs": 2,
+    "max_in_task_gap": 0.3927,
+    "rss": 1628.77,
+    "gpu": 3550,
+    "C": 57.49,
+    "F": 16.709,
+    "times": {
+      "six": [
+        6,
+        0.13265,
+        0.33742
+      ],
+      "test_": [
+        10,
+        1.45242,
+        3.49563
+      ],
+      "motion/": null,
+      "reel/": null
+    }
+  },
+  {
+    "revision": 2,
+    "objects": 416,
+    "total_tris": 90299,
+    "assembly": 63270,
+    "duplicates": 0,
+    "instancing_ratio": 0.086,
+    "Mpx": 18.22,
+    "MiB": 0.6,
+    "load": 0.17,
+    "samples": 58,
+    "jobs": 1,
+    "max_in_task_gap": 0.3943,
+    "rss": 1550.26,
+    "gpu": 4530,
+    "C": 57.038,
+    "F": 16.651,
+    "times": {
+      "six": [
+        6,
+        0.08753,
+        0.1008
+      ],
+      "test_": [
+        10,
+        1.90242,
+        4.83671
+      ],
+      "motion/": null,
+      "reel/": null
+    }
+  },
+  {
+    "revision": 3,
+    "objects": 444,
+    "total_tris": 106809,
+    "assembly": 76636,
+    "duplicates": 0,
+    "instancing_ratio": 0.083,
+    "Mpx": 18.58,
+    "MiB": 1.01,
+    "load": 0.09,
+    "samples": 62,
+    "jobs": 1,
+    "max_in_task_gap": 0.3928,
+    "rss": 1059.3,
+    "gpu": 4056,
+    "C": 57.036,
+    "F": 16.514,
+    "times": {
+      "six": [
+        6,
+        0.11085,
+        0.17062
+      ],
+      "detail_": [
+        15,
+        1.38944,
+        1.5796
+      ],
+      "motion/": null,
+      "reel/": null
+    }
+  },
+  {
+    "revision": 4,
+    "objects": 444,
+    "total_tris": 107013,
+    "assembly": 76760,
+    "duplicates": 0,
+    "instancing_ratio": 0.083,
+    "Mpx": 18.58,
+    "MiB": 1.02,
+    "load": 0.17,
+    "samples": 868,
+    "jobs": 10,
+    "max_in_task_gap": 0.3965,
+    "rss": 1759.59,
+    "gpu": 5602,
+    "C": 57.017,
+    "F": 14.715,
+    "times": {
+      "six": [
+        6,
+        0.09695,
+        0.10942
+      ],
+      "detail_": [
+        15,
+        1.48378,
+        1.65499
+      ],
+      "motion/": [
+        144,
+        0.08529,
+        0.09744
+      ],
+      "reel/": [
+        144,
+        1.32628,
+        1.40447
+      ]
+    }
+  }
+]
