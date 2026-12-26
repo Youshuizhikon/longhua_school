@@ -1,0 +1,27 @@
+{
+  "keys_per_curve": 144,
+  "curves": 7,
+  "cuts": [
+    49,
+    97
+  ],
+  "renders": [
+    {
+      "frame": 24,
+      "camera": "P2_ReviewTrack",
+      "lens_mm": 30.0
+    },
+    {
+      "frame": 72,
+      "camera": "P2_ReviewTrack",
+      "lens_mm": 27.0
+    },
+    {
+      "frame": 120,
+      "camera": "P2_ReviewTrack",
+      "lens_mm": 31.0
+    }
+  ],
+  "restored_objects": 444,
+  "dirty": false
+}

@@ -1,0 +1,171 @@
+{
+  "source_sha256": "ffeab2b5738184e05c55017f19e65883bf1268e37c54e67c2ef641f77b525ef5",
+  "standalone_sha256": "52416e6fd94a9fc6f2dba54ef132439eb1895e9e15d3829b454e12c1fced0c5a",
+  "still_images": {
+    "front.png": [
+      960,
+      540,
+      "1b144f76b37de7ee023372ec554e31a7045d94a971563756d766396d5ed0130b"
+    ],
+    "back.png": [
+      960,
+      540,
+      "78c107ecf23f7f800d0a134e410957bca2a0fec1274bf2dcf2c69c7597a2d589"
+    ],
+    "left.png": [
+      960,
+      540,
+      "1df4118688b48239d8fcb3e45c67b1e155567e7acfc36be64de6ceb4564bb56a"
+    ],
+    "right.png": [
+      960,
+      540,
+      "6a44aed4fdc0f0bef1877b0e79ef45fe02cdbac6744652e26a755db9a22f6f99"
+    ],
+    "top.png": [
+      960,
+      540,
+      "7d4c8bf5969784f2e0aa531c334b72d5ae97b2280da0b03eef141372edea3c80"
+    ],
+    "45.png": [
+      960,
+      540,
+      "529567eff000b12f348d85e0385babb41fe19cdd52e9f3ab1dd3ec97dc86e6f6"
+    ],
+    "detail_bridge.png": [
+      1920,
+      1080,
+      "6b9b9804b92810fbbeb80b2dbdf9bc26f3a6e79e49e05b760eada141f7df053c"
+    ],
+    "detail_court.png": [
+      1920,
+      1080,
+      "8cd389b699578cf6ed5054a907f4c7b50348f925b85040bae937d7660e959afd"
+    ],
+    "detail_flowers.png": [
+      1920,
+      1080,
+      "ebe3c765ad338fff20eebf37ad4e54f1f5f7211e736d5eebd94e44345020d6f1"
+    ],
+    "detail_garden.png": [
+      1920,
+      1080,
+      "e087d3e47472f4631d65447d7e08f2199d539292926e801558435479c7c36a59"
+    ],
+    "detail_hero.png": [
+      1920,
+      1080,
+      "c06d4e12c32a6fecc31ebdbbf7f3e17bdb1b66d828cb23ebbd0837f0c1052cc4"
+    ],
+    "detail_motto.png": [
+      1920,
+      1080,
+      "b754b07ba14e425fff28c8a908514755b1bd725b5cd307923efec76239ae4626"
+    ],
+    "detail_passage.png": [
+      1920,
+      1080,
+      "0a2a045640b3cd3fee8de76dc475e3877e60e4b92c43f2d7e55880a56b08fb7e"
+    ],
+    "detail_rear.png": [
+      1920,
+      1080,
+      "36b06af80bc6a5ba380951c5209df1dac9c9ce1fda32df88d02efcd87cb0310a"
+    ],
+    "detail_roof.png": [
+      1920,
+      1080,
+      "5e0b308c7906dfe76d6f72f2438023d853dff781ec7baecf3a0e1f41d93fe4be"
+    ],
+    "detail_shade.png": [
+      1920,
+      1080,
+      "db760e660bbe5d6a8a4165dbe6b0decb5666c5cffeb1bba3c37c04d9637fbe1a"
+    ],
+    "detail_sun.png": [
+      1920,
+      1080,
+      "65a3bc7505e36d805d5a16456f14acef096176f1d2f49d76ab7f05eb32be91f3"
+    ],
+    "detail_threshold.png": [
+      1920,
+      1080,
+      "ad43c1c7ad838b656d6b166aeed6edd71f17ec2a896765eb5e175aa0c79bb92c"
+    ],
+    "detail_tower.png": [
+      1920,
+      1080,
+      "837c631d12415319fdb88542a15827c21649914b5c4bb377727e59586f86fa42"
+    ],
+    "detail_walk.png": [
+      1920,
+      1080,
+      "474936c405a7d99f659a433e20d286c8b45b1c6855a4744c8e6f825df49580d8"
+    ],
+    "detail_windows.png": [
+      1920,
+      1080,
+      "9b14c57c2ceec92c49a5c9b422cf1ac034f2f6cf9ce6e67e1f9bfbeb576dd77e"
+    ]
+  },
+  "renders": [
+    {
+      "frame": 24,
+      "camera": "P2_ReviewTrack",
+      "lens_mm": 30.0,
+      "reference_png": 23,
+      "mean_abs_RGB8_differences_vs_023_071_119": [
+        0.27178,
+        60.024188,
+        44.896424
+      ],
+      "sha256": "6d0a0689021c31f276ffe5d6dc268000e1e2bfc15068daeb6b5efc2869cb7d34"
+    },
+    {
+      "frame": 72,
+      "camera": "P2_ReviewTrack",
+      "lens_mm": 27.0,
+      "reference_png": 71,
+      "mean_abs_RGB8_differences_vs_023_071_119": [
+        60.068512,
+        0.001082,
+        70.958926
+      ],
+      "sha256": "6592a8d8030c8b83c58fbdfb2fad9efe2cca80265e16cda9dbc5eb38423f0cf5"
+    },
+    {
+      "frame": 120,
+      "camera": "P2_ReviewTrack",
+      "lens_mm": 31.0,
+      "reference_png": 119,
+      "mean_abs_RGB8_differences_vs_023_071_119": [
+        44.863418,
+        70.889579,
+        0.476002
+      ],
+      "sha256": "1cfde80324463d1a66116ff60ab70728d433717c4cedb8c340c473c6d04f0e19"
+    }
+  ],
+  "video": {
+    "M02_P2_1080p.mp4": {
+      "frames": 144,
+      "unique": 144,
+      "fps": 24,
+      "width": 1920,
+      "height": 1080,
+      "duration": 6.0,
+      "sha256": "1d8f967bb974ddf5dc14c36f37f172bd19a01f143bc67f967e3b2704b9a931ab",
+      "max_mean_abs_RGB8_error": 1.69934
+    },
+    "M02_WB.mp4": {
+      "frames": 144,
+      "unique": 144,
+      "fps": 24,
+      "width": 960,
+      "height": 540,
+      "duration": 6.0,
+      "sha256": "dfea6e95a6d265f1865e11d3cd43d7466ab7033ece84bf35b28b9606dc69801a",
+      "max_mean_abs_RGB8_error": 1.73371
+    }
+  }
+}
